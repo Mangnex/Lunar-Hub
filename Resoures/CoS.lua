@@ -20,7 +20,7 @@ return {
 	},
 	["Event"] = {
 		Active = true,
-		Name = "Summer Paradise",
+		Name = "Winter Event",
 	},
 	["Realms"] = {
 		[136015760267602] = {
