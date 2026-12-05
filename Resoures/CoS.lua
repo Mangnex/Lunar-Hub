@@ -1,6 +1,23 @@
 local Interactions: Folder = game:FindFirstChild("Interactions")
 
 return {
+	["Group"] = {
+		Id = 2919215,
+		BlacklistedRoles = {
+			"❤️ Contributor",
+			"Staff",
+			"Admin",
+			"Test Access",
+			"UGC",
+			"Community / Marketing",
+			"Merch",
+			"Developer",
+			"Product",
+			"Manager",
+			"Co-Owner",
+			"Owner",
+		},
+	},
 	["Event"] = {
 		Active = true,
 		Name = "Summer Paradise",
@@ -203,7 +220,7 @@ return {
 			},
 			Garra = {
 				Type = "Main",
-				Position = Vector3.new(2335.667236328125, 252.4554443359375, 1343.141845703125),
+				Position = Vector3.new(3265.81494140625, 375.7565612792969, 1514.44091796875),
 				Goal = 250,
 				Order = 3,
 			},
