@@ -1,275 +1,120 @@
-local GameResources = {
+--!shared
+return {
 	["Worlds"] = {
-		["Lobby"] = {
+		["Origins"] = {
 			Order = 1,
 			PlaceId = 3475397644,
-			Icon = "rbxassetid://14050961846",
-			Background = "rbxassetid://7472361349",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(238, 154, 52)),
-				ColorSequenceKeypoint.new(0.22, Color3.fromRGB(240, 166, 61)),
-				ColorSequenceKeypoint.new(0.59, Color3.fromRGB(253, 223, 104)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 228, 108)),
-			}),
+			LoreStonesPosition = {
+				Vector3.new(-2235.828369140625, -68.46167755126953, 61.272769927978516),
+				Vector3.new(-738.2410278320312, 52.786155700683594, -248.13877868652344),
+				Vector3.new(-1409.755859375, 173.5356903076172, -1584.2142333984375),
+				Vector3.new(1967.218994140625, 558.4447631835938, -1266.2342529296875),
+				Vector3.new(2068.936767578125, 480.337646484375, 1346.991455078125),
+			},
 		},
 		["Grassland"] = {
 			Order = 2,
 			PlaceId = 3475419198,
-			Icon = "rbxassetid://14050962623",
-			Background = "rbxassetid://15515691676",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(77, 159, 23)),
-				ColorSequenceKeypoint.new(0.53, Color3.fromRGB(206, 249, 78)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(211, 255, 81)),
-			}),
+			LoreStonesPosition = {
+				Vector3.new(1702.824462890625, 413.92938232421875, -1134.4195556640625),
+				Vector3.new(466.7156066894531, 198, -286.67047119140625),
+				Vector3.new(416.5317687988281, 214.00003051757812, 47.952762603759766),
+				Vector3.new(-278.35418701171875, 618.2797241210938, -1130.974365234375),
+				Vector3.new(-1227.705078125, 188.6112060546875, 995.0723876953125),
+			},
 		},
 		["Jungle"] = {
 			Order = 3,
 			PlaceId = 3475422608,
-			Icon = "rbxassetid://14050962238",
-			Background = "rbxassetid://8042982078",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 149, 152)),
-				ColorSequenceKeypoint.new(0.45, Color3.fromRGB(84, 250, 157)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(88, 255, 158)),
-			}),
+			LoreStonesPosition = {
+				Vector3.new(-104.81306457519531, -81.7113037109375, 629.0119018554688),
+				Vector3.new(147.57350158691406, 58.052406311035156, 478.5342712402344),
+				Vector3.new(-382.2470703125, 153.84068298339844, 1101.8414306640625),
+				Vector3.new(118.76515197753906, 493.5838623046875, 249.62979125976562),
+				Vector3.new(-958.9004516601562, 94.01822662353516, 1020.2744140625),
+			},
 		},
 		["Volcano"] = {
 			Order = 4,
 			PlaceId = 3487210751,
-			Icon = "rbxassetid://14050964131",
-			Background = "rbxassetid://9430074264",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(255, 56, 63)),
-				ColorSequenceKeypoint.new(0.21, Color3.fromRGB(255, 67, 63)),
-				ColorSequenceKeypoint.new(0.62, Color3.fromRGB(255, 249, 73)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 206, 60)),
-			}),
+			LoreStonesPosition = {
+				Vector3.new(240.38006591796875, 0.8078847527503967, 1504.822265625),
+				Vector3.new(651.8084106445312, 288.43194580078125, -205.01181030273438),
+				Vector3.new(589.9332275390625, 180.03042602539062, -17.301671981811523),
+				Vector3.new(-260.9456481933594, 121.37246704101562, -1085.8541259765625),
+				Vector3.new(-1085.118408203125, 702.9136352539062, -1101.487060546875),
+			},
 		},
 		["Tundra"] = {
 			Order = 5,
 			PlaceId = 3623549100,
-			Icon = "rbxassetid://14050961382",
-			Background = "rbxassetid://14109662615",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(192, 192, 192)),
-				ColorSequenceKeypoint.new(0.71, Color3.fromRGB(231, 231, 231)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(231, 231, 231)),
-			}),
+			LoreStonesPosition = {
+				Vector3.new(1412.459228515625, 1485.68212890625, 1139.1844482421875),
+				Vector3.new(772.8762817382812, 1491.95361328125, 2121.90869140625),
+				Vector3.new(1276.555908203125, 1771.3798828125, 486.9456787109375),
+				Vector3.new(-262.7299499511719, 2157.134033203125, -671.5453491210938),
+				Vector3.new(1426.3824462890625, 1410.9144287109375, 1970.4598388671875),
+			},
 		},
 		["Ocean"] = {
 			Order = 6,
 			PlaceId = 3737848045,
-			Icon = "rbxassetid://14050962029",
-			Background = "rbxassetid://10320067075",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(37, 21, 255)),
-				ColorSequenceKeypoint.new(0.29, Color3.fromRGB(52, 157, 255)),
-				ColorSequenceKeypoint.new(0.48, Color3.fromRGB(62, 242, 255)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(64, 252, 255)),
-			}),
+			LoreStonesPosition = {
+				Vector3.new(-304.9634094238281, -105.578369140625, 1933.491455078125),
+				Vector3.new(281.7069396972656, 211.3123779296875, 427.1563415527344),
+				Vector3.new(-323.0736999511719, 204.52716064453125, -316.776611328125),
+				Vector3.new(-939.2339477539062, 220.0316619873047, 171.4147491455078),
+				Vector3.new(508.7821655273438, 153.1225128173828, 2219.577392578125),
+			},
 		},
 		["Desert"] = {
 			Order = 7,
 			PlaceId = 3752680052,
-			Icon = "rbxassetid://14050963099",
-			Background = "rbxassetid://8035077339",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(226, 143, 59)),
-				ColorSequenceKeypoint.new(0.57, Color3.fromRGB(251, 223, 161)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 235, 176)),
-			}),
+			LoreStonesPosition = {
+				Vector3.new(17.51271629333496, 49.78982162475586, 695.826171875),
+				Vector3.new(113.30394744873047, 84.33078002929688, -1753.4925537109375),
+				Vector3.new(104.74217987060547, 1117.311767578125, -2176.479736328125),
+				Vector3.new(-1482.546875, 1150.449951171875, 836.1323852539062),
+				Vector3.new(-1782.2900390625, 236.841796875, -2112.427490234375),
+			},
 		},
 		["Fantasy"] = {
 			Order = 8,
 			PlaceId = 4174118306,
-			Icon = "rbxassetid://14050962837",
-			Background = "rbxassetid://10997974038",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(255, 158, 245)),
-				ColorSequenceKeypoint.new(0.21, Color3.fromRGB(237, 167, 246)),
-				ColorSequenceKeypoint.new(0.63, Color3.fromRGB(128, 228, 254)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(121, 233, 255)),
-			}),
+			LoreStonesPosition = {
+				Vector3.new(-328.3519287109375, 118.34413146972656, 521.5382690429688),
+				Vector3.new(-1462.8978271484375, 99.54615020751953, 247.6935272216797),
+				Vector3.new(1315.8165283203125, 428.1503601074219, -877.5231323242188),
+				Vector3.new(2059.60791015625, 788.4610595703125, -2169.24267578125),
+				Vector3.new(1636.43115234375, 510.66070556640625, -2558.518798828125),
+			},
 		},
-		["Toxic"] = {
+		["Wasteland"] = {
 			Order = 9,
 			PlaceId = 4728805070,
-			Icon = "rbxassetid://14050961074",
-			Background = "rbxassetid://7472365719",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(38, 252, 0)),
-				ColorSequenceKeypoint.new(0.51, Color3.fromRGB(220, 254, 75)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(247, 255, 87)),
-			}),
+			LoreStonesPosition = {
+				Vector3.new(-686.7982177734375, 304.70648193359375, -1574.3436279296875),
+				Vector3.new(306.7139587402344, 145.91213989257812, -1402.64794921875),
+				Vector3.new(2332.4658203125, 296.22564697265625, -536.3085327148438),
+				Vector3.new(98.46897888183594, 576.546875, 1211.0477294921875),
+				Vector3.new(-2094.493408203125, 381.45281982421875, -1138.744140625),
+			},
 		},
 		["Prehistoric"] = {
 			Order = 10,
 			PlaceId = 4869039553,
-			Icon = "rbxassetid://14050961630",
-			Background = "rbxassetid://7472364858",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(165, 70, 33)),
-				ColorSequenceKeypoint.new(0.44, Color3.fromRGB(242, 206, 111)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 229, 125)),
-			}),
+			LoreStonesPosition = {
+				Vector3.new(-653.0609741210938, 97.62398529052734, -117.16934967041016),
+				Vector3.new(-481.8975524902344, 235.47857666015625, 252.00802612304688),
+				Vector3.new(-1116.7073974609375, 121.01695251464844, 4.922199726104736),
+				Vector3.new(-1580.086181640625, 295.95108032226562, -1712.2545166015625),
+				Vector3.new(1271.0274658203125, 414.09255981445312, -1112.6947021484375),
+			},
 		},
 		["Shinrin"] = {
 			Order = 11,
 			PlaceId = 125804922932357,
-			Icon = "rbxassetid://121914622788747",
-			Background = "rbxassetid://115802889732355",
-			Color = ColorSequence.new({
-				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(226, 143, 59)),
-				ColorSequenceKeypoint.new(0.57, Color3.fromRGB(251, 223, 161)),
-				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 235, 176)),
-			}),
+			LoreStonesPosition = {},
 		},
-	},
-	["Potions"] = {},
-	["Foods"] = {
-		["Apple"] = {
-			["Image"] = 8817643566,
-		},
-		["Carrot"] = {
-			["Image"] = 8817628215,
-		},
-		["Peach"] = {
-			["Image"] = 8817637998,
-		},
-		["Banana"] = {
-			["Image"] = 8817693445,
-		},
-		["Onion"] = {
-			["Image"] = 8817690021,
-		},
-		["Watermelon"] = {
-			["Image"] = 8817666936,
-		},
-		["Pumpkin"] = {
-			["Image"] = 8817609454,
-		},
-		["Pineapple"] = {
-			["Image"] = 8817618940,
-		},
-		["Dragonfruit"] = {
-			["Image"] = 8817702607,
-		},
-		["Coconut"] = {
-			["World"] = "Prehistoric",
-			["Image"] = 8817678239,
-		},
-		["Corn"] = {
-			["Image"] = 8817646262,
-		},
-		["Pear"] = {
-			["Image"] = 8817629815,
-		},
-		["Broccoli"] = {
-			["Image"] = 8817635161,
-		},
-		["Mushroom"] = {
-			["Image"] = 8817698881,
-		},
-		["Almond"] = {
-			["Image"] = 8817683265,
-		},
-		["Kelp"] = {
-			["Image"] = 8817656152,
-		},
-		["PricklyPear"] = {
-			["Image"] = 8817606110,
-		},
-		["GlowingMushroom"] = {
-			["Image"] = 8817621649,
-		},
-		["JuniperBerry"] = {
-			["Image"] = 8817705807,
-		},
-		["Avacado"] = {
-			["World"] = "Prehistoric",
-			["Image"] = 8817670033,
-		},
-		["Lemon"] = {
-			["Image"] = 8817649177,
-		},
-		["Strawberry"] = {
-			["Image"] = 8817632460,
-		},
-		["Potato"] = {
-			["Image"] = 8817640230,
-		},
-		["Cherry"] = {
-			["Image"] = 8817696269,
-		},
-		["Blueberry"] = {
-			["Image"] = 8817686659,
-		},
-		["Grapes"] = {
-			["Image"] = 8817651366,
-		},
-		["Chili"] = {
-			["Image"] = 8817601770,
-		},
-		["CottonCandy"] = {
-			["Image"] = 8817612347,
-		},
-		["Lime"] = {
-			["Image"] = 8817708266,
-		},
-		["CacaoBean"] = {
-			["Image"] = 8817672586,
-		},
-		["KajiFruit"] = {
-			["World"] = "Shinrin",
-			["Image"] = 71995107858467,
-		},
-		["Edamame"] = {
-			["Image"] = 131694513217317,
-		},
-		["MistSudachi"] = {
-			["World"] = "Shinrin",
-			["Image"] = 110184426558554,
-		},
-		["PotentSakuraBerry"] = {
-			["Image"] = 112199675324187,
-		},
-	},
-	["Resources"] = {
-		"Leaf",
-		"Wood",
-		"Copper",
-		"Stone",
-		"Petal",
-		"Honeycomb",
-		"Bamboo",
-		"Aloe",
-		"Quartz",
-		"Coal",
-		"IronWood",
-		"LavaCrystal",
-		"Snow",
-		"Icicle",
-		"IceCrystal",
-		"Shell",
-		"SeaStar",
-		"MagicCrystal",
-		"Sand",
-		"Sandstone",
-		"CactusPiece",
-		"Blossom",
-		"FairyJar",
-		"Amethyst",
-		"ToxicWaste",
-		"ConcentratedPoison",
-		"FellCrystal",
-		"Fossil",
-		"Amber",
-		"Geode",
-		"Spiritwood",
-		"MistCrystal",
-		"Limestone",
 	},
 }
-
-return GameResources
