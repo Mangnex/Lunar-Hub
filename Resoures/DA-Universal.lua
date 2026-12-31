@@ -1,7 +1,7 @@
 --!shared
 return {
 	["Worlds"] = {
-		["Origins"] = {
+		["Lobby"] = {
 			Order = 1,
 			PlaceId = 3475397644,
 			LoreStonesPosition = {
@@ -89,7 +89,7 @@ return {
 				Vector3.new(1636.43115234375, 510.66070556640625, -2558.518798828125),
 			},
 		},
-		["Wasteland"] = {
+		["Toxic"] = {
 			Order = 9,
 			PlaceId = 4728805070,
 			LoreStonesPosition = {
