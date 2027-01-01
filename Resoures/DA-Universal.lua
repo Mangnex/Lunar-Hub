@@ -4,6 +4,7 @@ return {
 		["Lobby"] = {
 			Order = 1,
 			PlaceId = 3475397644,
+			Fruit = "Lemon",
 			LoreStonesPosition = {
 				Vector3.new(-2235.828369140625, -68.46167755126953, 61.272769927978516),
 				Vector3.new(-738.2410278320312, 52.786155700683594, -248.13877868652344),
@@ -15,6 +16,7 @@ return {
 		["Grassland"] = {
 			Order = 2,
 			PlaceId = 3475419198,
+			Fruit = "Strawberry",
 			LoreStonesPosition = {
 				Vector3.new(1702.824462890625, 413.92938232421875, -1134.4195556640625),
 				Vector3.new(466.7156066894531, 198, -286.67047119140625),
@@ -26,6 +28,7 @@ return {
 		["Jungle"] = {
 			Order = 3,
 			PlaceId = 3475422608,
+			Fruit = "Potato",
 			LoreStonesPosition = {
 				Vector3.new(-104.81306457519531, -81.7113037109375, 629.0119018554688),
 				Vector3.new(147.57350158691406, 58.052406311035156, 478.5342712402344),
@@ -37,6 +40,7 @@ return {
 		["Volcano"] = {
 			Order = 4,
 			PlaceId = 3487210751,
+			Fruit = "Cherry",
 			LoreStonesPosition = {
 				Vector3.new(240.38006591796875, 0.8078847527503967, 1504.822265625),
 				Vector3.new(651.8084106445312, 288.43194580078125, -205.01181030273438),
@@ -48,6 +52,7 @@ return {
 		["Tundra"] = {
 			Order = 5,
 			PlaceId = 3623549100,
+			Fruit = "Blueberry",
 			LoreStonesPosition = {
 				Vector3.new(1412.459228515625, 1485.68212890625, 1139.1844482421875),
 				Vector3.new(772.8762817382812, 1491.95361328125, 2121.90869140625),
@@ -59,6 +64,7 @@ return {
 		["Ocean"] = {
 			Order = 6,
 			PlaceId = 3737848045,
+			Fruit = "Grapes",
 			LoreStonesPosition = {
 				Vector3.new(-304.9634094238281, -105.578369140625, 1933.491455078125),
 				Vector3.new(281.7069396972656, 211.3123779296875, 427.1563415527344),
@@ -70,6 +76,7 @@ return {
 		["Desert"] = {
 			Order = 7,
 			PlaceId = 3752680052,
+			Fruit = "Chili",
 			LoreStonesPosition = {
 				Vector3.new(17.51271629333496, 49.78982162475586, 695.826171875),
 				Vector3.new(113.30394744873047, 84.33078002929688, -1753.4925537109375),
@@ -81,6 +88,7 @@ return {
 		["Fantasy"] = {
 			Order = 8,
 			PlaceId = 4174118306,
+			Fruit = "CottonCandy",
 			LoreStonesPosition = {
 				Vector3.new(-328.3519287109375, 118.34413146972656, 521.5382690429688),
 				Vector3.new(-1462.8978271484375, 99.54615020751953, 247.6935272216797),
@@ -92,6 +100,7 @@ return {
 		["Toxic"] = {
 			Order = 9,
 			PlaceId = 4728805070,
+			Fruit = "Lime",
 			LoreStonesPosition = {
 				Vector3.new(-686.7982177734375, 304.70648193359375, -1574.3436279296875),
 				Vector3.new(306.7139587402344, 145.91213989257812, -1402.64794921875),
@@ -103,6 +112,7 @@ return {
 		["Prehistoric"] = {
 			Order = 10,
 			PlaceId = 4869039553,
+			Fruit = "CacaoBean",
 			LoreStonesPosition = {
 				Vector3.new(-653.0609741210938, 97.62398529052734, -117.16934967041016),
 				Vector3.new(-481.8975524902344, 235.47857666015625, 252.00802612304688),
@@ -114,6 +124,7 @@ return {
 		["Shinrin"] = {
 			Order = 11,
 			PlaceId = 125804922932357,
+			Fruit = "MistSudachi",
 			LoreStonesPosition = {},
 		},
 	},
